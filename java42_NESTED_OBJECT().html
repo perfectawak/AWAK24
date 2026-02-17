@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<h1>Javascript OBJECT</h1>
+<h2> Accessing Nested Object</h2>
+
+    <p id="demo"></p>
+    <script>
+         // created nested objects
+         const Awakcars = {
+            name : "Mr. AWAk",
+            age : "40",
+            listofcars : {
+                car1:"BMW",
+                car2:"TOYOTA",
+                car3:"AUDI",
+                car4: "GENESiS",
+            }
+         }
+         document.getElementById("demo").innerHTML = 
+         Awakcars.listofcars.car1;
+    </script>
+</body>
+</html>

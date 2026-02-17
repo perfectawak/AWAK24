@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript sets</h1>
+
+    <p>you can iterate over set values with for...of: </p>
+    <p id="demo"></p>
+    <script>
+
+        // create a set 
+        const letters = new
+        Set(["a","b","c"]);
+        
+        // list all elements
+        let text = "";
+        for (const x of letters) {
+            text += x + "<br>";
+        }
+
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</body>
+</html>

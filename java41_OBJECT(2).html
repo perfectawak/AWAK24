@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>can you describe your car? </h1>
+
+     <p>you said you are the owner of this car can 
+        you, please tell us how your car looks like!</p>
+
+        <p id="demo"></p>
+    <script>
+
+        const  car= {
+            name : "Benz",
+            color : "red color",
+            year : "2020",
+            model : "C class",
+            speed : "354 millage"
+        };
+
+        document.getElementById("demo").innerHTML = "i,have a" + " " + car.year + " " + car.color + " " + car.model + " " +
+        car.name + " " + "which runs the speed of" + " " + car.speed + " " + "in 2mins";
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <h1> Javascript Classes</h1>
+   
+    <p>Creating two car objects from a car class:</p>
+    
+    <p id="demo"></p>
+
+   <script>
+
+        class Car {
+            constructor(name,year,color) {
+                this.name = name;
+                this.year = year;
+            }
+        }
+
+        const myCar1 = new Car("Benz",2012);
+
+        const myCar3 = new Car("Lexus",2022);
+
+        document.getElementById("demo").innerHTML = myCar1.name + "" + myCar2 ;
+        
+    </script>
+</body>
+</html>

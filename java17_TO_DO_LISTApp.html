@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <input type="text" id="task" placeholder="Add a new task">
+    <button onclick="addtask()">Add Task</button>
+
+    <ul id="tasklist"></ul>
+
+    <script>
+
+        function addtask(){
+            let taskvalue = document.getElementById("task").value;
+            
+            if(taskvalue === "")return;
+            
+            let listitem = document.createElement("li")
+
+            listitem.innerHTML = taskvalue + " <button onclick='removetask(this)'> Remove </button>";
+
+            document.getElementById("tasklist").appendChild(listitem);
+
+            document.getElementById("task").value = ""; //clear input
+        }
+
+        function removetask(button){
+            let taskitem = button.parentNode;
+
+            document.getElementById("tasklist").removechild(taskitem);
+        }
+    </script>
+</body>
+</html>

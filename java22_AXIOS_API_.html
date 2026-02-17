@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        axiois.get('https://api.example.com/data')
+
+        .then(Response => console.log(response.data)) // show the data
+
+        .cath(error => console.error('Error:',error)) // handle errors
+
+        console.log(axiois)
+    </script>
+</body>
+</html>

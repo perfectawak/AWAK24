@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h1>JavaScript Objects</h1> 
+    
+    <h2>Object Constructors</h2>
+
+    <p id="demo"></p>
+    
+    <script>
+
+       function Person(first,last,eye,age){
+        this.firstName = first;
+        this.lastName = last;
+        this.eyeColor = eye;
+        this.age = age;
+        this.fullName = function(){
+            return this.firstName + " " + this.lastName;
+        }
+       } 
+
+      const myDad = new Person("Peter","Awak",50,"brown");
+
+      document.getElementById("demo").innerHTML = "My Father's name is," + " " + myDad.fullName();
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JavaScript objects</h1>
+
+    <h2>object constructors</h2>
+
+    <p id="demo1"></p>
+    
+    <p id="demo2"></p>
+
+    <p id="demo3"></p>
+    
+    <script>
+
+        function Person (first, last,age, skin) {
+            this.firstName = first;
+            this.lastName = last;
+            this.age = age;
+            this.skin = skin;
+        }
+
+        const myDad = new Person("Mr.Kingsley", "P.Awak", 50, "brown");
+
+        document.getElementById("demo1").innerHTML = "My Dad's name is"+ " " + myDad.firstName
+        + " " + myDad.lastName + " " + "and he is," + " " + myDad.age + " " + "he has" +
+        " " + myDad.skin + " " + "color.";
+
+        const myMum = new Person("Mrs.Uduak","P.Awak",45,"dark");
+
+        document.getElementById("demo2").innerHTML = "My Mum's name is," + " " + myMum.firstName + " " + myMum.lastName + " " + "she has" + " "
+         + myMum.skin + " " + "color.";
+    
+        const mySis = new Person("Miss Goodness","P.Awak",20,"light-brown")
+
+        document.getElementById("demo3").innerHTML ="My Sister's name is," + " " + mySis.firstName + " " + mySis.lastName + " " + "she has" + " "
+        + mySis.skin + " " + "color.";
+    </script>
+</body>
+</html>
